@@ -18,10 +18,10 @@ function connect()
 {
 	$db = [
 		'driver' => 'oracle',
-		'username' => 'demo',
-		'password' => 'demo',
-		'database' => '(DESCRIPTION=(ADDRESS_LIST = (ADDRESS = (PROTOCOL = TCP)(HOST = 127.0.0.1)(PORT = 1521)))(CONNECT_DATA=(SID=demo)))',
-		'charset' => 'utf8'
+		'username' => 'travis',
+		'password' => 'travis',
+		'database' => '(DESCRIPTION=(ADDRESS_LIST = (ADDRESS = (PROTOCOL = TCP)(HOST = localhost)(PORT = 1521)))(CONNECT_DATA=(SID=xe)))',
+		'charset' => 'utf8',
 	];
 	return new Connection($db);
 }
@@ -35,9 +35,6 @@ function repository()
 
 
 test(function () {
-
-	dump(repository());
-
 	$row = repository()->find(1);
 
 	Assert::same(1, $row->getSampleId());
