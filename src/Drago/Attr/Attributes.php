@@ -11,22 +11,13 @@ namespace Drago\Attr;
 
 
 /**
- * Retrieving attributes from the repository.
+ * Get table information.
  */
-trait Attributes
+class Attributes
 {
-	/**
-	 * Parse Repository attributes table and primary key.
-	 */
-	public function attributes(): array
-	{
-		$reflection = new \ReflectionClass(static::class);
-		$attrs = $reflection->getAttributes();
-
-		$arr = [];
-		foreach ($attrs as $attr) {
-			$arr = $attr->getArguments();
-		}
-		return $arr;
+	public function __construct(
+		public string $name,
+		public string $primary,
+	) {
 	}
 }
