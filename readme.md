@@ -1,6 +1,7 @@
 # Drago Database
 
-Simple database helpers built on top of Dibi.
+Repositories and entities on top of [Dibi](https://dibiphp.com): a `Table` with common queries, saving of
+arrays and entities, camelCase properties mapped to snake_case columns, and transactions.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/drago-ex/database/blob/main/license)
 [![PHP version](https://badge.fury.io/ph/drago-ex%2Fdatabase.svg)](https://badge.fury.io/ph/drago-ex%2Fdatabase)
@@ -19,10 +20,6 @@ Simple database helpers built on top of Dibi.
 ```
 composer require drago-ex/database
 ```
-
-## Knowledge
-
-- [Dibi - smart database layer for PHP](https://github.com/dg/dibi)
 
 ## Basic Repository Example
 
@@ -90,6 +87,8 @@ the record is updated, otherwise a new record is inserted:
 $this->table->save(['column' => 'value']);
 $this->table->save(['id' => 1, 'column' => 'value']);
 ```
+
+After an insert, `getInsertId()` returns the new primary key.
 
 ## Using Entities
 
