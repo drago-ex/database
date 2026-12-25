@@ -11,7 +11,6 @@ use Dibi\Row;
 /**
  * Dibi's Fluent that fetches records as the entity class. The clauses run through Fluent::__call() (which
  * returns static); the tags below only give them the type of this class, so chains keep record()/recordAll().
- *
  * @template T of Row
  * @method $this select(mixed ...$field)
  * @method $this distinct()

@@ -14,7 +14,6 @@ use function is_array, sprintf;
  * new Table($connection, ArticleEntity::Table, ArticleEntity::PrimaryKey, ArticleEntity::class).
  * Records are fetched as the entity, without one as Dibi rows; a table without a primary key (a view)
  * cannot get or save a record by it.
- *
  * @template T of Row = Row
  */
 readonly class Table
