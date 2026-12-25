@@ -40,7 +40,7 @@ class ArrayResultDriver implements ResultDriver
 	}
 
 
-	public function fetch(bool $type): ?array
+	public function fetch(bool $assoc): ?array
 	{
 		return $this->rows[$this->position++] ?? null;
 	}
